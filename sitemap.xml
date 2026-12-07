@@ -237,6 +237,49 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Nogales and Santa Cruz County -->
+  <url>
+    <loc>https://rebateaz.com/blog/buying-a-home-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://rebateaz.com/blog/first-time-home-buyer-programs-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://rebateaz.com/blog/selling-a-home-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://rebateaz.com/es/comprar-casa-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://rebateaz.com/es/programas-comprar-casa-primera-vez-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://rebateaz.com/es/vender-casa-nogales-az.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <url>
     <loc>https://rebateaz.com/new-homes/</loc>
     <lastmod>2026-09-28</lastmod>
